@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:Package xmlns:ns0="http://www.wfmc.org/2008/XPDL2.1" Id="Pkg_Collaboration_Diagram" Name="Process_1">
+  <ns0:WorkflowProcesses>
+    <ns0:WorkflowProcess Id="Process_1" Name="Process_1">
+      <ns0:Activities>
+        <ns0:Activity Id="Task_1hcentk" Name="Send Project Requirements" ActivityType="Task" Duration="13" />
+        <ns0:Activity Id="Activity_1b24aia" Name="Receive Proposal" ActivityType="Task" Duration="7" />
+        <ns0:Activity Id="Activity_0uvnzhi" Name="Review Proposal" ActivityType="Task" Duration="6" />
+        <ns0:Activity Id="Activity_089kq8p" Name="Send Feedback" ActivityType="Task" Duration="10" />
+        <ns0:Activity Id="Activity_0nr3noe" Name="Recieve Contract" ActivityType="Task" Duration="12" />
+        <ns0:Activity Id="Activity_10ks8b5" Name="Review Contract" ActivityType="Task" Duration="9" />
+        <ns0:Activity Id="Activity_1j0efo1" Name="Review integrated Features" ActivityType="Task" Duration="13" />
+        <ns0:Activity Id="Activity_1g1x1y6" Name="Send Feedback" ActivityType="Task" Duration="5" />
+      </ns0:Activities>
+      <ns0:Transitions>
+        <ns0:Transition Id="SequenceFlow_0h21x7r" From="StartEvent_1y45yut" To="Task_1hcentk" />
+        <ns0:Transition Id="Flow_1hj1h8o" From="Task_1hcentk" To="Activity_1b24aia" />
+        <ns0:Transition Id="Flow_0o18pd4" From="Activity_1b24aia" To="Activity_0uvnzhi" />
+        <ns0:Transition Id="Flow_1r0a0vq" From="Activity_0uvnzhi" To="Activity_089kq8p" />
+        <ns0:Transition Id="Flow_0ey0j52" From="Activity_089kq8p" To="Activity_0nr3noe" />
+        <ns0:Transition Id="Flow_1ekd6oc" From="Activity_0nr3noe" To="Activity_10ks8b5" />
+        <ns0:Transition Id="Flow_1bvgbii" From="Activity_10ks8b5" To="Activity_1j0efo1" />
+        <ns0:Transition Id="Flow_15vqf7h" From="Activity_1j0efo1" To="Activity_1g1x1y6" />
+        <ns0:Transition Id="Flow_1xynp58" From="Activity_1g1x1y6" To="Event_00k0pww" />
+      </ns0:Transitions>
+      <ns0:Events>
+        <ns0:Event Id="StartEvent_1y45yut" Name="StartEvent_1y45yut" Trigger="Start" />
+        <ns0:Event Id="Event_00k0pww" Name="Event_00k0pww" Trigger="End" />
+      </ns0:Events>
+      <ns0:Routes />
+    </ns0:WorkflowProcess>
+  </ns0:WorkflowProcesses>
+  <ns0:Pools>
+    <ns0:Pool Id="Pool_Process_1" Name="Process_1">
+      <ns0:Lanes />
+    </ns0:Pool>
+  </ns0:Pools>
+</ns0:Package>

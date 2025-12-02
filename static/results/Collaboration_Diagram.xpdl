@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xpdl:Package xmlns:xpdl="http://www.wfmc.org/2008/XPDL2.1" Id="Pkg_Collaboration_Diagram" Name="Process_1">
+  <xpdl:WorkflowProcesses>
+    <xpdl:WorkflowProcess Id="Process_1" Name="Process_1">
+      <xpdl:Activities>
+        <xpdl:Activity Id="Task_1hcentk" Name="Send Project Requirements" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_1b24aia" Name="Receive Proposal" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_0uvnzhi" Name="Review Proposal" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_089kq8p" Name="Send Feedback" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_0nr3noe" Name="Recieve Contract" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_10ks8b5" Name="Review Contract" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_1j0efo1" Name="Review integrated Features" ActivityType="Task"/>
+        <xpdl:Activity Id="Activity_1g1x1y6" Name="Send Feedback" ActivityType="Task"/>
+      </xpdl:Activities>
+      <xpdl:Transitions>
+        <xpdl:Transition Id="SequenceFlow_0h21x7r" From="StartEvent_1y45yut" To="Task_1hcentk"/>
+        <xpdl:Transition Id="Flow_1hj1h8o" From="Task_1hcentk" To="Activity_1b24aia"/>
+        <xpdl:Transition Id="Flow_0o18pd4" From="Activity_1b24aia" To="Activity_0uvnzhi"/>
+        <xpdl:Transition Id="Flow_1r0a0vq" From="Activity_0uvnzhi" To="Activity_089kq8p"/>
+        <xpdl:Transition Id="Flow_0ey0j52" From="Activity_089kq8p" To="Activity_0nr3noe"/>
+        <xpdl:Transition Id="Flow_1ekd6oc" From="Activity_0nr3noe" To="Activity_10ks8b5"/>
+        <xpdl:Transition Id="Flow_1bvgbii" From="Activity_10ks8b5" To="Activity_1j0efo1"/>
+        <xpdl:Transition Id="Flow_15vqf7h" From="Activity_1j0efo1" To="Activity_1g1x1y6"/>
+        <xpdl:Transition Id="Flow_1xynp58" From="Activity_1g1x1y6" To="Event_00k0pww"/>
+      </xpdl:Transitions>
+      <xpdl:Events>
+        <xpdl:Event Id="StartEvent_1y45yut" Name="StartEvent_1y45yut" Trigger="Start"/>
+        <xpdl:Event Id="Event_00k0pww" Name="Event_00k0pww" Trigger="End"/>
+      </xpdl:Events>
+      <xpdl:Routes/>
+    </xpdl:WorkflowProcess>
+  </xpdl:WorkflowProcesses>
+  <xpdl:Pools>
+    <xpdl:Pool Id="Pool_Process_1" Name="Process_1">
+      <xpdl:Lanes/>
+    </xpdl:Pool>
+  </xpdl:Pools>
+</xpdl:Package>
